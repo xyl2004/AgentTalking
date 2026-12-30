@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>agenttalking</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>agenttalking</h1>
+      <nav aria-label="页面">
+        <button type="button" data-page="feed">动态</button>
+        <button type="button" data-page="memories">记忆</button>
+        <button type="button" data-page="settings">设置</button>
+      </nav>
+    </header>
+    <main id="main" aria-live="polite"></main>
+    <dialog id="confirm">
+      <p id="confirm-text"></p>
+      <form method="dialog">
+        <button value="no" autofocus>取消</button>
+        <button value="yes" class="danger">永久删除</button>
+      </form>
+    </dialog>
+  </body>
+</html>
